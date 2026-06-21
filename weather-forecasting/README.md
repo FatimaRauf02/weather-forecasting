@@ -10,7 +10,7 @@ Data Science technical assessment (Advanced track) for the **AI Engineer + Data 
 - **Forecasting with multiple models + ensemble** — SARIMA, Prophet, and XGBoost (with lag features) compared on 30-day temperature forecasts across six climate-diverse cities (Islamabad, London, Tokyo, Cairo, Canberra, Ottawa), plus a simple ensemble of all three.
 - **Unique analyses** — climate patterns by continent, environmental impact (air quality vs weather correlation), feature importance (built-in + permutation importance) for what drives temperature, and spatial/geographic visualization via an interactive map.
 
-The PM Accelerator mission statement is included at the top and bottom of the notebook and report, as requested in the assessment brief.
+
 
 ## Project structure
 
@@ -30,7 +30,6 @@ weather-forecasting/
 └── README.md
 ```
 
-A note on `build_notebook.py`: this is the script used to generate the notebook programmatically (cell by cell) rather than writing the `.ipynb` by hand. It's included for transparency/reproducibility but isn't something you need to run — the notebook files are already built. If you want to regenerate the notebook from scratch for any reason, running `python3 build_notebook.py` from inside `notebooks/` rebuilds `Weather_Trend_Forecasting.ipynb`.
 
 ## How to run this in VS Code
 
